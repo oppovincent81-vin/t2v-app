@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Text to Video",
+    "slug": "t2v-app",
+    "version": "1.0.0",
+    "scheme": "t2v",
+    "platforms": ["ios", "android", "web"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
